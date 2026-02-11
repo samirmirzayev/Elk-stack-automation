@@ -36,8 +36,8 @@ server.name: {{ ansible_hostname|lower }}
 # These settings enable SSL for outgoing requests from the Kibana server to the browser.
 {% if kibana_https_enabled %}
 server.ssl.enabled: true
-server.ssl.key: {{ kibana_certs_dir }}/{{ dns_names[0] }}.pem
-server.ssl.certificate: {{ kibana_certs_dir }}/{{ dns_names[0] }}.key
+server.ssl.key: {{ kibana_certs_dir }}/{{ dns_names[0] }}.key
+server.ssl.certificate: {{ kibana_certs_dir }}/{{ dns_names[0] }}.pem
 {% endif %}
 
 # =================== System: Elasticsearch ===================
